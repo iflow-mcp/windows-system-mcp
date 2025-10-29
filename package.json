@@ -1,5 +1,5 @@
 {
-  "name": "windows-system-mcp",
+  "name": "@iflow-mcp/windows-system-mcp",
   "version": "1.0.0",
   "description": "A comprehensive MCP server for Windows system operations including file management, process control, and system monitoring",
   "main": "build/index.js",
